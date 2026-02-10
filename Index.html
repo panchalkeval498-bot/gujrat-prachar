@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ગુજરાત પ્રચાર</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Noto Serif Gujarati", Georgia, serif;
+      background: #f2f2f2;
+      color: #222;
+    }
+    header {
+      background: #000;
+      color: #fff;
+      padding: 25px 15px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+      letter-spacing: 2px;
+    }
+    header p {
+      margin-top: 8px;
+      font-style: italic;
+      color: #ccc;
+    }
+    nav {
+      background: #b30000;
+      padding: 12px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+    .headline {
+      background: #fff;
+      padding: 20px;
+      border-left: 6px solid #b30000;
+      margin-bottom: 20px;
+    }
+    .headline h2 {
+      margin-top: 0;
+      font-size: 30px;
+    }
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+    }
+    .news-card {
+      background: #fff;
+      padding: 15px;
+      border-radius: 4px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .news-card h3 {
+      margin-top: 0;
+      color: #b30000;
+    }
+    footer {
+      background: #000;
+      color: #ccc;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ગુજરાત પ્રચાર</h1>
+  <p>ગુજરાત અને સમાજની અવાજ</p>
+</header>
+
+<nav>
+  <a href="#latest">તાજા સમાચાર</a>
+  <a href="#local">સ્થાનિક</a>
+  <a href="#national">રાષ્ટ્રીય</a>
+  <a href="#contact">સંપર્ક</a>
+</nav>
+
+<div class="container">
+  <section id="latest" class="headline">
+    <h2>બ્રેકિંગ ન્યૂઝ અહીં લખો</h2>
+    <p>
+      આજના મુખ્ય સમાચાર અહીં વિગતવાર લખી શકો છો. આ વિભાગમાં મહત્વપૂર્ણ અને તાજા સમાચાર મૂકવામાં આવે છે.
+    </p>
+  </section>
+
+  <section class="news-grid">
+    <div class="news-card" id="local">
+      <h3>સ્થાનિક સમાચાર</h3>
+      <p>તમારા વિસ્તારના મહત્વપૂર્ણ સમાચાર અને અપડેટ્સ.</p>
+    </div>
+    <div class="news-card" id="national">
+      <h3>રાષ્ટ્રીય સમાચાર</h3>
+      <p>દેશભરના રાજકીય અને મહત્વપૂર્ણ સમાચાર.</p>
+    </div>
+    <div class="news-card">
+      <h3>વ્યવસાય સમાચાર</h3>
+      <p>બજાર, અર્થતંત્ર અને વ્યવસાય સંબંધિત માહિતી.</p>
+    </div>
+    <div class="news-card">
+      <h3>ક્રીડા સમાચાર</h3>
+      <p>રમતગમતના તાજા સ્કોર અને અપડેટ્સ.</p>
+    </div>
+  </section>
+</div>
+
+<footer id="contact">
+  <p>સંપર્ક: gujratprachar@email.com | ફોન: +91-XXXXXXXXXX</p>
+  <p>© 2026 ગુજરાત પ્રચાર. સર્વહક્ક સંરક્ષિત.</p>
+</footer>
+
+</body>
+</html>
